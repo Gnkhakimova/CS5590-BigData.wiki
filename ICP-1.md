@@ -3,4 +3,8 @@ Task
 Configuration  
 Features: Intelij, Hadoop, Hive etc  
 Question 1:  
-Input:  
+Input:  images  
+output  
+Limitations  
+References  
+
