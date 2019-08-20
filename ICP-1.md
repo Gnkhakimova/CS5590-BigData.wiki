@@ -12,23 +12,23 @@
 * Hue account  
 ## Features
 In this ICP 1 we used Cloudera terminal to complete task, which required to create, load, append files in HDFS. For visualization part we used Hue to display appended file.   
-## Installation   
+## 1. Installation   
 Install Cloudera and Oracle VM and run Cloudera on VM.    
-### Input 
-### Output  
-## Download dataset
+**Input**  
+**Output**  
+## 2. Download dataset
 Created localfile directory on desktop and downloaded two datasets from given links.     
-### Input 
-### Output 
-## HDFS
+**Input**  
+**Output**  
+## 3. HDFS
 Copied files to HDFS from local machine. Appended two files into third, newly created file called "_out.txt_". Displayed head and tail of the file on Cloudera terminal. Appended existing 3 files into new file called "_final.txt_"    
-### Input 
-### Output   
-## Hue
+**Input**  
+**Output**  
+## 4. Hue
 Visualized appended file using Hue by going to HDFS folder and selecting a path to the file.     
-### Input 
-### Output   
-## Limitations   
+**Input**  
+**Output**  
+## Limitations     
 * Download time is very long  
 * Had issues with opening Cloudera from VM, which required to empty some space on my local machine. 
 ## References  
