@@ -15,12 +15,10 @@
 In this ICP 1 we used Cloudera terminal to complete task, which required to create, load, append files in HDFS. For visualization part we used Hue to display appended file.   
 ## 1. Installation   
 Install Cloudera and Oracle VM and run Cloudera on VM.    
-**Input**  
-**Output**  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%201/ICP%201/Documentation/vm.JPG?raw=true)    
 ## 2. Download dataset
 Created localfile directory on desktop and downloaded two datasets from given links.     
-**Input**  
-**Output**  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%201/ICP%201/Documentation/localfile.JPG?raw=true)  
 ## 3. HDFS
 Copied files to HDFS from local machine. Appended two files into third, newly created file called "_out.txt_". Displayed head and tail of the file on Cloudera terminal. Appended existing 3 files into new file called "_final.txt_"  
 * Created directory called ICP1 in HDFS        
