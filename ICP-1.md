@@ -23,17 +23,17 @@ Created localfile directory on desktop and downloaded two datasets from given li
 **Output**  
 ## 3. HDFS
 Copied files to HDFS from local machine. Appended two files into third, newly created file called "_out.txt_". Displayed head and tail of the file on Cloudera terminal. Appended existing 3 files into new file called "_final.txt_"  
-Created directory called ICP1 in HDFS        
+* Created directory called ICP1 in HDFS        
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%201/ICP%201/Documentation/i1.JPG?raw=true)  
-Copied two text files to HDFS directory from local machine    
+* Copied two text files to HDFS directory from local machine    
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%201/ICP%201/Documentation/i2.JPG?raw=true)  
-Appended two copied files into new third file called out.txt    
+* Appended two copied files into new third file called out.txt    
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%201/ICP%201/Documentation/i3.JPG?raw=true)   
-Displaying head of the third file in terminal     
+* Displaying head of the third file in terminal     
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%201/ICP%201/Documentation/i4.JPG?raw=true)  
-Displaying tail of the third file in terminal    
+* Displaying tail of the third file in terminal    
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%201/ICP%201/Documentation/i5.JPG?raw=true)   
-Appended three files into newly created fourth file called final.txt  
+* Appended three files into newly created fourth file called final.txt  
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%201/ICP%201/Documentation/i6.JPG?raw=true)   
 ## 4. Hue
 Visualized appended file using Hue by going to HDFS folder and selecting a path to the file.     
