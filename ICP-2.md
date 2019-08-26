@@ -9,6 +9,8 @@
 2. Cloudera  
 3. Eclipse IDE  
 ## Features  
-For this task we had to use MapReduce function to perform word count operation.   
+For this task we had to use MapReduce function to perform word count operation. Code if written in Java using Eclipse IDE. First task should output word count and second task should count words which start with letter "a". Input first stored to HDFS file which in fed to MapReduce function and output will be stored on HDFS as well. 
+**1. Download two input files locally. Using Cloudera terminal create folder in HDFS and store those input files inside HDFS.**    
+  
 ## Limitation  
 ## Reference   
