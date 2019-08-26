@@ -14,11 +14,15 @@ For this task we had to use MapReduce function to perform word count operation. 
 Download two input files locally. Using Cloudera terminal create folder in HDFS and store those input files inside HDFS.  
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%202/ICP%202/Documentation/3.JPG?raw=true)   
 **2. Implementation - Part 1**   
-Used given code to run Word Count function to perform word count. Word count class takes input file and calls "map" function first and then "reduce" function.  
+Used given code to run Word Count function to perform word count. Word count class takes input file and calls "map" function first and then "reduce" function.   
+Run WordCount class from terminal using following command.  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%202/ICP%202/Documentation/4.JPG?raw=true)   
 **3. Implementation - Part 2**  
 Made change to map function by adding additional logic which will only map words which starts with leading "a".   
-![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%202/ICP%202/Documentation/6.JPG?raw=true)   
-  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%202/ICP%202/Documentation/6.JPG?raw=true)  
+**4. Output**  
+Output final result to HDFS file and from HDFS file copies it to local system.   
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%202/ICP%202/Documentation/5.JPG?raw=true)    
    
   
 ## Limitation  
