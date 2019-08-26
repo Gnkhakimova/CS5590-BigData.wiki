@@ -15,3 +15,4 @@ Download two input files locally. Using Cloudera terminal create folder in HDFS 
   
 ## Limitation  
 ## Reference   
+1. https://hadoop.apache.org/docs/r2.4.1/hadoop-project-dist/hadoop-common/FileSystemShell.html    
