@@ -15,4 +15,5 @@ Download two input files locally. Using Cloudera terminal create folder in HDFS 
   
 ## Limitation  
 ## Reference   
-1. https://hadoop.apache.org/docs/r2.4.1/hadoop-project-dist/hadoop-common/FileSystemShell.html    
+1. https://hadoop.apache.org/docs/r2.4.1/hadoop-project-dist/hadoop-common/FileSystemShell.html   
+2. http://www.shabdar.org/hadoop-java/138-how-to-create-and-run-eclipse-project-with-a-mapreduce-sample.html     
