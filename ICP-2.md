@@ -11,7 +11,15 @@
 ## Features  
 For this task we had to use MapReduce function to perform word count operation. Code if written in Java using Eclipse IDE. First task should output word count and second task should count words which start with letter "a". Input first stored to HDFS file which in fed to MapReduce function and output will be stored on HDFS as well.   
 **1. Input files**    
-Download two input files locally. Using Cloudera terminal create folder in HDFS and store those input files inside HDFS.    
+Download two input files locally. Using Cloudera terminal create folder in HDFS and store those input files inside HDFS.  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%202/ICP%202/Documentation/3.JPG?raw=true)   
+**2. Implementation - Part 1**   
+Used given code to run Word Count function to perform word count. Word count class takes input file and calls "map" function first and then "reduce" function.  
+**3. Implementation - Part 2**  
+Made change to map function by adding additional logic which will only map words which starts with leading "a".   
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%202/ICP%202/Documentation/6.JPG?raw=true)   
+  
+   
   
 ## Limitation  
 ## Reference   
