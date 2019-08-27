@@ -22,7 +22,10 @@ Made change to map function by adding additional logic which will only map words
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%202/ICP%202/Documentation/6.JPG?raw=true)  
 **4. Output**  
 Output final result to HDFS file and from HDFS file copies it to local system.   
-![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%202/ICP%202/Documentation/5.JPG?raw=true)    
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%202/ICP%202/Documentation/5.JPG?raw=true)   
+
+## Bonus  
+For bonus part we had to check of given number is prime or not. Updated reduce function to check for prime number using MapReduce function.     
      
 ## Limitation   
 1. had to spent some time to configure environment.  
