@@ -1,8 +1,10 @@
 # ICP 2  
 ## Hadoop MapReduce and Hadoop Distributed File System (HDFS)   
-[Source Code](https://github.com/Gnkhakimova/CS5590-BigData/tree/master/Lesson%202/ICP%202/Source%20Code/ICP2)   
+[Source Code](https://github.com/Gnkhakimova/CS5590-BigData/tree/master/Lesson%202/ICP%202/Source%20Code/ICP2)  
+[Bonus Source Code](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%202/ICP%202/Source%20Code/ICP2/Bonus.txt)     
 [Output - Part 1](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%202/ICP%202/Documentation/ICP2-1)  
 [Output - Part 2](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%202/ICP%202/Documentation/ICP2-2)  
+[Bonus Output](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%202/ICP%202/Source%20Code/ICP2/Bonus%20Output.txt)    
 ## Tasks  
 1. Count frequency of the word for given text file using MapReduce function.  
 2. Count frequency of the word which starts with letter "a" using MapReduce function.  
