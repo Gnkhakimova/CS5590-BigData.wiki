@@ -23,9 +23,9 @@ Made change to map function by adding additional logic which will only map words
 **4. Output**  
 Output final result to HDFS file and from HDFS file copies it to local system.   
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%202/ICP%202/Documentation/5.JPG?raw=true)    
-   
-  
-## Limitation  
+     
+## Limitation   
+1. had to spent some time to configure environment.  
 ## Reference   
 1. https://hadoop.apache.org/docs/r2.4.1/hadoop-project-dist/hadoop-common/FileSystemShell.html   
 2. http://www.shabdar.org/hadoop-java/138-how-to-create-and-run-eclipse-project-with-a-mapreduce-sample.html     
