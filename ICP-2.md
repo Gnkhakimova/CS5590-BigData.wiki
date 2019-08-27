@@ -1,6 +1,8 @@
 # ICP 2  
 ## Hadoop MapReduce and Hadoop Distributed File System (HDFS)   
-[Source Code](https://github.com/Gnkhakimova/CS5590-BigData/tree/master/Lesson%202/ICP%202/Source%20Code/ICP2)  
+[Source Code](https://github.com/Gnkhakimova/CS5590-BigData/tree/master/Lesson%202/ICP%202/Source%20Code/ICP2)   
+[Output - Part 1](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%202/ICP%202/Documentation/ICP2-1)  
+[Output - Part 2](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%202/ICP%202/Documentation/ICP2-2)  
 ## Tasks  
 1. Count frequency of the word for given text file using MapReduce function.  
 2. Count frequency of the word which starts with letter "a" using MapReduce function.  
@@ -25,7 +27,11 @@ Output final result to HDFS file and from HDFS file copies it to local system.
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%202/ICP%202/Documentation/5.JPG?raw=true)   
 
 ## Bonus  
-For bonus part we had to check of given number is prime or not. Updated reduce function to check for prime number using MapReduce function.     
+For bonus part we had to check of given number is prime or not. Updated reduce function to check for prime number using MapReduce function. "1" - Prime number, "0" - not Prime number.   
+
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%202/ICP%202/Documentation/8.JPG?raw=true)     
+   
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%202/ICP%202/Documentation/7.JPG?raw=true)   
      
 ## Limitation   
 1. had to spent some time to configure environment.  
