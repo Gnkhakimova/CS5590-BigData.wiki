@@ -13,9 +13,9 @@
 ## Features  
 For this task we had to create map and reduce function which would perform matrix multiplication and output result to separate file. map function will read input file and reduce function will perform multiplication.    
 **1. Input files**    
-Download two input files with 3x3 matrix values. Uploaded input file to the system and called Map and Reduce function on it.
- ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%203/Documentation/1.JPG?raw=true)  
-![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%203/Documentation/2.JPG?raw=true)  
+Download two input files with 3x3 matrix values. Uploaded input file to the system and called Map and Reduce function on it.  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%203/Documentation/1.JPG?raw=true)      
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%203/Documentation/2.JPG?raw=true)    
 **2. Implementation - Part 1**   
 Ran Matrix Multiply class which reads input files, passes input values to Map function which parses input vales and then calls Reduce function which perform multiplication.  
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%203/Documentation/5.JPG?raw=true)  
