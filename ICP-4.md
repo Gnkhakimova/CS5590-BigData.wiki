@@ -35,14 +35,23 @@ Which country got medals for Shooting, year wise classification.
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%204/ICP%204/Documentation/7.JPG?raw=true)  
 </br>  
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%204/ICP%204/Documentation/12.JPG?raw=true)  
-**Task 3**  
+**Task 3**   
+1.Create 3 tables called movies, ratings and users. Load the data into tables.  
+2.For movies table:–List all movies with genre of movie is “Action” and “Drama”  
+3.For Ratings table:–List movie ids of all movies with rating equal to 5.4.Find top 11 average rated "Action" movies with descending order of rating.  
+–( Hint: Need to perform join operation on Movies and Ratings table)    
+ 
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%204/ICP%204/Documentation/17.JPG?raw=true)  
 </br>  
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%204/ICP%204/Documentation/17.JPG?raw=true)  
 </br>  
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%204/ICP%204/Documentation/18.JPG?raw=true)  
-**3. Bonus**  
+**3. Bonus**   
+List all the movies with its genre where the movie genre is Action or Drama and the average movie rating is in between 4.4 -4.9 and only the male users rate the movie   
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%204/ICP%204/Documentation/20.JPG?raw=true)  
-## Limitation   
-## Reference   
+
+## Reference  
+1. https://www.edureka.co/blog/hive-commands-with-examples  
+2. https://www.ukdataservice.ac.uk/media/604456/hiveworkshoppractical.pdf  
+ 
     
