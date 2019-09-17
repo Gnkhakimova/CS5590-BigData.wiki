@@ -22,7 +22,7 @@ Download input tables. Uploaded input to newly created Hive tables Petrol, Olymp
 </br>     
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%204/ICP%204/Documentation/13.JPG?raw=true)  
 
-**2. Implementation** 
+**2. Implementation**   
 **Task 1**   
 Perform operations on Petrol dataset. List all distributors who have this difference, along with the year and the difference which they have in that year.  
   
