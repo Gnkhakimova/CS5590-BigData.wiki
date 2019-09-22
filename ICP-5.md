@@ -40,7 +40,7 @@ Load data set and  perform different queries on it.
 Had issue when transferring data from Hive to MySql since MySQL does not support complex data types, reduce job was trowing an exception, had to you different dataset which uses primitive data types.  
   
 ## Reference  
-1. https://www.edureka.co/blog/hive-commands-with-examples  
+1. https://www.educba.com/sqoop-commands/  
 2. https://www.ukdataservice.ac.uk/media/604456/hiveworkshoppractical.pdf  
  
     
