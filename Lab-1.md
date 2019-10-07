@@ -2,7 +2,9 @@
 # Lab assignment 1  
 _Gulnoza Khakimova - 13_  
 _Yujing Wu - 28_  
-_Han Zhou - 30_  
+_Han Zhou - 30_    
+**Video Link:**  
+[Video](https://www.youtube.com/watch?v=jsgowQGdlc8&list=PLzEqQ3Qx_92INDTS_GNT0H-d9za6umjAb)  
 **Source Code:**  
 **Task 1:**  
 [Code](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Source%20code/Lab1/WordCount/src/main/java/CommonFriends.java)    
