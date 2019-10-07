@@ -11,7 +11,9 @@ _Han Zhou - 30_
 [Output](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Source%20code/Lab1/WordCount/Output/part-r-00000)           
 **Task 2:**  
 [Code 1](https://github.com/Han0608/hzDemo/blob/master/lab1/top10rating.java)             
-[Code 2](https://github.com/Han0608/hzDemo/blob/master/lab1/top5categories.java)  
+[Code 2](https://github.com/Han0608/hzDemo/blob/master/lab1/top5categories.java)   
+**Task 3**  
+[Code](https://github.com/YujingWu528/BigDataProgrammingDemo/tree/master/Lab%201)   
 ## Introduction  
 
 MapReduce is a framework which is used to perform operations on large datasets. Data is divided into several parts and computed in parallel which speeds up a process. Framework contains two parts, data is sorted in Map function which runs in parallel on chunks of data, output form Map function is fed to Reduce function which performs requested computations, e.g Work Count. Hive is a software used to run queries using SQL on large datasets located on distributed storages, which helps to select, join data. Solr is a software used to search and analyze large datasets. 
