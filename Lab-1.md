@@ -40,18 +40,19 @@ Also created reduce function inside CommonFriend class. Inside reducer we loop t
 Inside main function we accept arguments with path to input and output files. Created a job which will call map and reduce functions.   
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/10.JPG?raw=true)  
 
-After successfully building a class I export a project into .jar format file, so it could run using Hadoop commands.  
+After successfully building a class I export a project into .jar format file, so it could run using Hadoop commands.    
 Below command shows how to run .jar project using Hadoop. as we can see out job started to run, first it execute Map function, followed by reducing function.   
-
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/2.JPG?raw=true)  
 
 After successfully running a code we can see that it produces an output file which will have a list of common friends.  
-
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/3.JPG?raw=true)
  
 Now we can display what is inside out output file  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/4.JPG?raw=true)
 
 
 Below is an output file which contains list of common friends first two numbers represent two facebook profiles and rest of it their common friends.   
-
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/5.JPG?raw=true)
 
 
 _Task 2_  
