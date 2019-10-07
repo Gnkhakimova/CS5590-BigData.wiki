@@ -30,15 +30,15 @@ Facebook has a system which will show common friend if you access an account, fo
 **Implementation**   
 
 Created directory in HDFS using hadoop commands. Added input file (dataset) into newly created folder in HDFS.   
-
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/1.JPG?raw=true)  
 
 Using Eclipse IDE created common friends project. Implemented Map function inside CommonFriend class. Map function accepts input file, creates tokonized which will loop through our dataset. Out Maps data into 3 arrays, lineArray, friendArray and tempArra, by storing main person with a list of his friends, mapping is continued for all profiles.   
-
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/8.JPG?raw=true)  
 
 Also created reduce function inside CommonFriend class. Inside reducer we loop through out mapped data and find common friends by comparing values inside each  list, if the values are equal we created new list and put common friend’s name inside it.   
-
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/9.JPG?raw=true)  
 Inside main function we accept arguments with path to input and output files. Created a job which will call map and reduce functions.   
-
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/10.JPG?raw=true)  
 
 After successfully building a class I export a project into .jar format file, so it could run using Hadoop commands.  
 Below command shows how to run .jar project using Hadoop. as we can see out job started to run, first it execute Map function, followed by reducing function.   
