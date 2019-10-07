@@ -7,7 +7,7 @@ _Han Zhou - 30_
 **Task 1:**  
 [Code](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Source%20code/Lab1/WordCount/src/main/java/CommonFriends.java)    
 [Output](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Source%20code/Lab1/WordCount/Output/part-r-00000)           
-**Task 2: Code 1**  
+**Task 2:**  
 [Code 1](https://github.com/Han0608/hzDemo/blob/master/lab1/top10rating.java)             
 [Code 2](https://github.com/Han0608/hzDemo/blob/master/lab1/top5categories.java)  
 ## Introduction  
