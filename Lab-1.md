@@ -217,7 +217,7 @@ B.Super Heros Dataset
 https://www.kaggle.com/claudiodavi/superhero-set/data  
 
 ## Parameters  
-_Task 1: _   
+_Task 1:_    
 * HDFS/Hadoop  
 * Eclipse  
 * Map Reduce Function  
@@ -235,7 +235,7 @@ Before implementing Lab assignment #1 we discussed nest approaches and methods i
 ## Conclusion   
 In given tasks we saw how MapReduce, Hive and Solr can be used in real world problems and how efficiently it can be implemented using different techniques. Hadoop and HDFS makes execution of big datasets faster, by splitting jobs among workers and running each job in parallel.   
 
-## ## Contribution   
+## Contribution   
 Gulnoza Khakimova - Completed task # 1  
 Yujing Wu - Completed task # 3  
 Han Zhou - Completed task # 2  
