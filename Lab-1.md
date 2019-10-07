@@ -3,7 +3,7 @@
 _Gulnoza Khakimova - 13_  
 _Yujing Wu - 28_  
 _Han Zhou - 30_  
-**Source Code: **  
+**Source Code:**  
 **Task 1: [Code](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Source%20code/Lab1/WordCount/src/main/java/CommonFriends.java)    
 [Output](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Source%20code/Lab1/WordCount/Output/part-r-00000)           
 **Task 2: Code 1**  
