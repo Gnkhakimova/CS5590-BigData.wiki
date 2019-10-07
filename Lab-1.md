@@ -220,17 +220,17 @@ B.Super Heros Dataset
 https://www.kaggle.com/claudiodavi/superhero-set/data  
 
 ## Parameters  
-_Task 1:_    
-* HDFS/Hadoop  
-* Eclipse  
-* Map Reduce Function  
-_Task 2: _  
-* Cloudera     
-* Eclipse  
-* HDFS/Hadoop  
-_Task 3:_   
-* Cloudera  
-* Hive  
+_Task 1:_        
+* HDFS/Hadoop    
+* Eclipse   
+* Map Reduce Function    
+_Task 2:_    
+* Cloudera       
+* Eclipse    
+* HDFS/Hadoop    
+_Task 3:_       
+* Cloudera    
+* Hive    
 
 ## Evaluation & discussion   
 Before implementing Lab assignment #1 we discussed nest approaches and methods in order to complete a given task. We decided to split the tasks among 3 team members.   
