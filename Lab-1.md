@@ -116,14 +116,14 @@ We list the file and show the details of the file. Last , we can sort the values
 
 _Task 3_  
 
-**HIVE USE CASE: **  
+**HIVE USE CASE:**  
 a.Create a Hive Table including Complex Data Types    
 b.Usebuilt-in functions in your queries  
 c.Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recognition,   topic discussion, most important terms, etc.). Use your innovation to think out of box.  
 **Request 1:**  
 For heroPower table, list heroes’ name, agility and matter absorption of the top 10 heroes with ascending order of name.  
  
-**Request 2:**  
+**Request 2:**    
 For heroInfo table, list all of the top 10 with ascending order of id.  
  
 **Request 3:**  
@@ -151,27 +151,27 @@ List 10 results of heroes’ name and accelerated healing status with good align
 List 10 results of heroes’ id, name, gender and race with the cold resistance status is True and in good alignment.   
 
 **Implementation:**  
-Download the dataset B and load it to hive.   
-![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/21.JPG?raw=true)  
-**Query 1**  
-![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/22.JPG?raw=true)  
-**Query 2**  
-![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/23.JPG?raw=true)  
-**Query 3**
-![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/24.JPG?raw=true)  
-**Query 4**
+Download the dataset B and load it to hive.    
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/21.JPG?raw=true)    
+**Query 1**    
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/22.JPG?raw=true)    
+**Query 2**    
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/23.JPG?raw=true)    
+**Query 3**  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/24.JPG?raw=true)    
+**Query 4**  
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/25.JPG?raw=true)  
-**Query 5**
+**Query 5**  
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/26.JPG?raw=true)  
-**Query 6**
+**Query 6**  
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/27.JPG?raw=true)  
-**Query 7**
+**Query 7**  
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/28.JPG?raw=true)  
-**Query 8**
+**Query 8**  
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/29.JPG?raw=true)  
-**Query 9**
+**Query 9**  
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/30.JPG?raw=true)  
-**Query 10**
+**Query 10**  
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/31.JPG?raw=true)  
 
 
