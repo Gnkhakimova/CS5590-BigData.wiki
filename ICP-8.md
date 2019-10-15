@@ -1,5 +1,5 @@
 # ICP 8  
-[Source Code](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%201/ICP%201/Source%20Code/ICP1.txt)  
+[Source Code](https://github.com/Gnkhakimova/CS5590-BigData/tree/master/Lesson%208/ICP%201/Source%20Code/ICP1/ICP1)  
 ## Installation / IntelliJ / Spark
 ## Tasks 
 1. Install IntelliJand Apache Spark 
