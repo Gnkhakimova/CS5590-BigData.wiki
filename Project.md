@@ -247,7 +247,7 @@ Finally, we 	evaluate our results. The last step, we can compare the training 	r
 
 ### Responsibility (Task, Person)  
 	
-**Gulnoza(Class	ID: 13 ):**   		 
+**Gulnoza(Class	ID: 13 ):**  Analyzed original data, cleaned dataset, implemented random forest algorithm to train our model, tested the model.  
 **Han Zhou(Class ID: 30):**  Done pretreatment of the original data. Use RandomForestRegressor() function to implement the idea. Give evaluate scores on the results.  Help finishing report.    
 **Yujing 	Wu(Class ID: )**
 
