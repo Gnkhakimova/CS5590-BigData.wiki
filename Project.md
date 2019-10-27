@@ -136,9 +136,14 @@ Next, we can 	apply the data to train a model. We can use 79 features of them to
 Finally, we 	can evaluate our results. The last step, we can compare the training 	results and the real value. Thus we can get a result about the 	accuracy of the model. And the higher the accuracy could be, the 	better our model would be. 	 
 ### Implementation  
 We load the data. And do some preparation for the pretreatment of data.
-First of all, we combine test set and train set to do EDA of features and Check missing value. Columns that contain missing value are shown below.There are 35 columns contain missing value (includes salePrice)
-Pic1()  
-	Based on data description, we found that the missing value in the following columns simply means 'None'.  
+First of all, we combine test set and train set to do EDA of features and Check missing value. Columns that contain missing value are shown below.There are 35 columns contain missing value (includes salePrice). Below is list of rows which contain missing data.  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/p12.png?raw=true)  
+Code below shows how to check missing data:  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/c1.JPG?raw=true)  
+After identifying missing data we need to fill them out.  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/c2.JPG?raw=true)  
+ 
+Based on data description, we found that the missing value in the following columns simply means 'None'.  
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/t1.png?raw=true)  
 Also, some of the 'None' value need to be expressed as 0.0    
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/t2.png?raw=true)  
