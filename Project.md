@@ -255,7 +255,7 @@ Finally, we 	evaluate our results. The last step, we can compare the training 	r
 **Yujing 	Wu(Class ID: )**
 
 **Contributions (members/percentage)**  
-Work to be completed    
+### Work to be completed    
 ### Description    
 We have to keep on fixing the model. Through adjust the parameters to improve our own model. Also, we can figure out some deep relationship in the data so that we can imply more functions to obtain more significant information.    
       
