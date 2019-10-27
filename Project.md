@@ -5,6 +5,8 @@ _Han Zhou_
 _Gulnoza Khakimova_  
 _Yujing Wu_   
 
+[Source code](https://github.com/Gnkhakimova/CS5590-BigData/tree/master/Project/CS5590-BigData-Project/CS5590-BigData-Project)  
+
 ## Project proposal  
 
 ### Goals and Objectives  
