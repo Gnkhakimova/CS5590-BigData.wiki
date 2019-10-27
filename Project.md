@@ -138,13 +138,18 @@ Finally, we 	can evaluate our results. The last step, we can compare the trainin
 We load the data. And do some preparation for the pretreatment of data.
 First of all, we combine test set and train set to do EDA of features and Check missing value. Columns that contain missing value are shown below.There are 35 columns contain missing value (includes salePrice)
 Pic1()  
-	Based on data description, we found that the missing value in the following columns simply means 'None'.
-Also, some of the 'None' value need to be expressed as 0.0  
-Then we fill the list with most common term since there are only a few missing value and replace null value with 0.
+	Based on data description, we found that the missing value in the following columns simply means 'None'.  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/t1.png?raw=true)  
+Also, some of the 'None' value need to be expressed as 0.0    
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/t2.png?raw=true)  
+Then we fill the list with most common term since there are only a few missing value and replace null value with 0.  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/t3.png?raw=true)  
 Since we have told before, original test set do not have target column. We use two ways to split the data.
 One is  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/t4.png?raw=true)  
 Pic2  
-The other one is  
+The other one is    
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/t5.png?raw=true)  
 Next, we do some analysis on the data.   	
  List 	top 10 heatmap   
 Pic3  
@@ -172,16 +177,20 @@ We use two approaches to do apply our ideas. The first one is to call function R
 
 
 ### Code  
-In this function, we use drop to clean the data. We choose three top mattered features to analyze and remove the rows with null values. Then we train_test_split function to split our data to get train set and validation set. Next, we fit the model with train data. Finally, we print out the score of the model using score function of metrics library.  
+In this function, we use drop to clean the data. We choose three top mattered features to analyze and remove the rows with null values. Then we train_test_split function to split our data to get train set and validation set. Next, we fit the model with train data. Finally, we print out the score of the model using score function of metrics library.    
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/t6.png?raw=true)  
 **Result**  
-The first part of the results is the prediction of the salesPrice.
-The second part is the score of the model.  
+The first part of the results is the prediction of the salesPrice.  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/t7.png?raw=true)  
+The second part is the score of the model.    
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/t8.png?raw=true)  
 	
  * Define 	RandomForestRegressor() implementation  
 
 
 In this implementation, we define the function by ourselves. As the same as the above one, we print out the score of the model using score function of metrics library.  
-Code:  
+Code:    
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/t9.png?raw=true)  
 Result:
 ### Preliminary Results
 The score of the model from the skl-learn library reach up to 0.94, which is high enough to prove the model is excellent and can get a great prediction.  
