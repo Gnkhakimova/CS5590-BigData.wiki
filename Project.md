@@ -171,24 +171,31 @@ Looks good except those two dots which does not make a sense, we can remove them
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/5.png?raw=true)  
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/p8.png?raw=true)  
 Yes, Pearson's correlation increased after cleaning the data.    
- * Garage 	Cars vs Sale Price    
+ * Garage 	Area vs Sale Price    
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/p3.png?raw=true)	  
- * Removing 	outliers manually (More than 4-cars, less than $300k) and check Pearson's correlation  
+ * Removing 	outliers manually (More than 1000 sqft, less than $300k) and check Pearson's correlation  
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/p4.png?raw=true)  
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/p11.png?raw=true)    	
  	
- * Garage 	Area vs Sale Price  
- * Removing 	outliers manually (More than 1000 sqft, less than $300k)	
-* Garage 	Area vs Sale Price  	
- * Basement 	Area vs Sale Price  	
- * First 	Floor Area vs Sale Price  	
- * Total 	Rooms vs Sale Price  	
- * Total 	Rooms vs Sale Price  
+ * Garage 	Cars vs Sale Price    
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/7.png?raw=true)  
+ * Removing 	outliers manually (More than 4 cars, less than $300k)  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/p1.png?raw=true)  
+ * Basement 	Area vs Sale Price   
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/p5.png?raw=true) 	  
+Looks good. no need to clean it.  
+ * First 	Floor Area vs Sale Price  	  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/p6.png?raw=true)  
+ * Total 	Rooms vs Sale Price  	  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/p7.png?raw=true)  
+  
 After analysis and pretreatment on original data, we finally get our valid input set for fitting the model.
 We use two approaches to do apply our ideas. The first one is to call function RandomForestRegressor() from skit-learn library. The second one is to define the function by our selves. For each function, we fit the model with training set and evaluate it with validation set.  
 	
  * Call 	RandomForestRegressor() implementation  
 
+Below is calculation of Pearson correlation after cleaning the data:  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/p14.png?raw=true)  
 
 ### Code  
 In this function, we use drop to clean the data. We choose three top mattered features to analyze and remove the rows with null values. Then we train_test_split function to split our data to get train set and validation set. Next, we fit the model with train data. Finally, we print out the score of the model using score function of metrics library.    
