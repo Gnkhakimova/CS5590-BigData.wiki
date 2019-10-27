@@ -254,11 +254,8 @@ Finally, we 	evaluate our results. The last step, we can compare the training 	r
 **Contributions (members/percentage)**  
 Work to be completed    
 ### Description    
-We have to keep on fixing the model. Through adjust the parameters to improve our own model. Also, we can figure out some deep relationship in the data so that we can imply more functions to obtain more significant information.
-**Responsibility (Task, Person)**   	
-Gulnoza: Find the dataset together and do the implement.   	
-Han Zhou: Find the dataset together and do the pretreatment. 	
-Yujing Wu: Find the dataset together and do the evaluation.    
+We have to keep on fixing the model. Through adjust the parameters to improve our own model. Also, we can figure out some deep relationship in the data so that we can imply more functions to obtain more significant information.    
+      
 ### Issues/Concerns  
 Some problems related with big data will be hard to make sense and even harder to imply them. Thus it is quite important for us to define good questions and use what we have learned from class flexibility.    
 ### References/Bibliography
