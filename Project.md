@@ -155,19 +155,28 @@ One is
 Pic2  
 The other one is    
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/t5.png?raw=true)  
-Next, we do some analysis on the data.   	
- List 	top 10 heatmap   
-Pic3  
-	
- * Overall 	Quality vs Sale Price  
-Pic4
-	
- * Living 	Area vs Sale Price  	
- * Removing 	outliers manually (Two points in the bottom right)  	
- * Living 	Area vs Sale Price  	
- * Garage 	Cars vs Sale Price  	
- * Removing 	outliers manually (More than 4-cars, less than $300k)  	
- * Garage 	cars vs Sale Price  	
+Next, we do some analysis on the data.  
+Lets display all data features that we have in matrix form  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/1.png?raw=true)       	
+Below is a list of top 10 heatmap, features which actually will be needed in predicting house prices.  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/2.png?raw=true)    
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/p13.png?raw=true)  
+Now we will visualize each feature in order to clean and organize data before training.   	
+ * Overall Quality vs Sale Price  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/3.png?raw=true)  
+Everything looks good, better quality of the house result in higher price.  	
+ * Living Area vs Sale Price  	 
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/4.png?raw=true)  
+Looks good except those two dots which does not make a sense, we can remove them and then we can check if it increased Pearson's correlation.  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/5.png?raw=true)  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/p8.png?raw=true)  
+Yes, Pearson's correlation increased after cleaning the data.    
+ * Garage 	Cars vs Sale Price    
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/p3.png?raw=true)	  
+ * Removing 	outliers manually (More than 4-cars, less than $300k) and check Pearson's correlation  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/p4.png?raw=true)  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/p11.png?raw=true)    	
+ 	
  * Garage 	Area vs Sale Price  
  * Removing 	outliers manually (More than 1000 sqft, less than $300k)	
 * Garage 	Area vs Sale Price  	
