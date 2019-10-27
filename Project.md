@@ -216,7 +216,8 @@ Code:
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/t9.png?raw=true)  
 Result:
 ### Preliminary Results
-The score of the model from the skl-learn library reach up to 0.94, which is high enough to prove the model is excellent and can get a great prediction.  
+The score of the model from the skl-learn library reach up to 0.94, which is high enough to prove the model is excellent and can get a great prediction.    
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Project/Screenshots/t8.png?raw=true)
 ### Project Management    
 ### Implementation status report    
 In the first place, we can not apply the function. Because there are so many null values. That makes our input set invalidate. To fix this    
