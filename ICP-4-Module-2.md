@@ -17,7 +17,7 @@ In this ICP 4 I used IntelliJ IDE to complete task, we had to use Spark Streamin
 For following task we had to write two classes, first for generating log files from given text file and second one is to read stream of logs and preform word count.  
 Bellow is an example of log file generation, which reads text file line by line and generated log file to desired "log" folder.  
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%2011/Documentation/icp4-4.png?raw=true)    
-next is an example of stream log reader and word counting.  
+Next is an example of stream log reader and word counting.  
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%2011/Documentation/icp4-5.png?raw=true)  
 Output:  
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%2011/Documentation/icp4-3.png?raw=true)  
@@ -28,10 +28,10 @@ We had to perform word count of a text received from server.
 Input:  
 ![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lesson%2011/Documentation/icp4-2.png?raw=true)  
 ## Limitations     
-* Had to do more research on RDD and how to pass a function. 
+* Had to do a research on how to generate log files in Scala.   
 ## References  
-1. https://spark.apache.org/docs/latest/rdd-programming-guide.html   
-2. https://medium.com/@KerrySheldon/breadth-first-search-in-apache-spark-d274403494ca 
+1. https://spark.apache.org/docs/latest/streaming-programming-guide.html  
+2. https://www.dataneb.com/post/streamingcontext-spark-streaming-word-count-example-scala  
 
 
 
