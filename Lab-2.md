@@ -33,7 +33,8 @@ For first task we had to perform common friend finder algorithm, like the one on
 **Implementation**   
 
 First we had to run DFS by calling `start-dfs.sh` command from command line, which will start all needed nodes. Next step was to create directory in HDFS place the file (dataset) into newly created directory, by calling `-copyFromLocal` command in HDFS. In order to copy a file we ad to make sure that our datanode is running. We can check running nodes by using `JPS` command.   
-![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%202/Documentation/Lab2-1.png =250x250)  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%202/Documentation/Lab2-1.png?raw=true)  
+ 
 For code implementation part we had to specify Hadoop Home and Spark Home variables, need to make sure that both are running on same version of Python. There are two functions in our code:  
 1. Map function  
 We map the data, by selection user and list of their friends. We store list of friends and give them unique keys   
