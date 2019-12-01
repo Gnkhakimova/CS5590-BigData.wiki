@@ -7,57 +7,42 @@ _Han Zhou - 30_
 Add video link  
 **Source Code:**  
 **Task 1:**  
-[Code](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Source%20code/Lab1/WordCount/src/main/java/CommonFriends.java)    
+[Code](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%202/Source%20Code/Lab2_Task1/Lab2_Task1/CommonFriends.py)    
 [Output](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Source%20code/Lab1/WordCount/Output/part-r-00000)           
 **Task 2:**  
-[Code 1](https://github.com/Han0608/hzDemo/blob/master/lab1/top10rating.java)             
-[Code 2](https://github.com/Han0608/hzDemo/blob/master/lab1/top5categories.java)   
+-- Code  
 **Task 3**  
-[Code](https://github.com/YujingWu528/BigDataProgrammingDemo/tree/master/Lab%201)   
+-- Code
 ## Introduction  
 
 MapReduce is a framework which is used to perform operations on large datasets. Data is divided into several parts and computed in parallel which speeds up a process. Framework contains two parts, data is sorted in Map function which runs in parallel on chunks of data, output form Map function is fed to Reduce function which performs requested computations, e.g Work Count. Hive is a software used to run queries using SQL on large datasets located on distributed storages, which helps to select, join data. Solr is a software used to search and analyze large datasets. 
 
 ## Objectives
 
-There are three tasks in Lab assignment #2, which need to be completed using different techniques and algorithms. 
-Find common friends using MapReduce algorithm. 
-Analyze Youtube dataset using MapReduce and run several queries. 
-Perform 10 queries in dataset B of Hive use case.   
+We implemented three tasks for Lab assignment #2 using Apache Spark. 
+Use MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Spark.   
+Create dataframe and perform different operations on it.  
+Perform Word-Count on Twitter Streaming Data using Spark.  
 
 ## Approaches/Methods   
 
-Different approaches were taken in order to complete given tasks.   
+Each task needed to be completed using different techniques on different datasets. 
 _Task 1_  
-Facebook has a system which will show common friend if you access an account, for this task we had to perform common friend finder algorithm using MapReduce function in Hadoop.   
+For first task we had to perform common friend finder algorithm, like the one on Facebook, which displays list of common friends. For task 1 we used MapReduce and ran the job on Apache Spark. Dataset was given to us and we stored it in HDFS so we could run our job. 
 
 **Implementation**   
 
-Created directory in HDFS using hadoop commands. Added input file (dataset) into newly created folder in HDFS.   
-![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/1.JPG?raw=true)  
-
-Using Eclipse IDE created common friends project. Implemented Map function inside CommonFriend class. Map function accepts input file, creates tokonized which will loop through our dataset. Out Maps data into 3 arrays, lineArray, friendArray and tempArra, by storing main person with a list of his friends, mapping is continued for all profiles.   
-![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/8.JPG?raw=true)  
-
-Also created reduce function inside CommonFriend class. Inside reducer we loop through out mapped data and find common friends by comparing values inside each  list, if the values are equal we created new list and put common friend’s name inside it.   
-![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/9.JPG?raw=true)  
-Inside main function we accept arguments with path to input and output files. Created a job which will call map and reduce functions.   
-![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/10.JPG?raw=true)  
-
-After successfully building a class I export a project into .jar format file, so it could run using Hadoop commands.    
-Below command shows how to run .jar project using Hadoop. as we can see out job started to run, first it execute Map function, followed by reducing function.   
-![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/2.JPG?raw=true)  
-
-After successfully running a code we can see that it produces an output file which will have a list of common friends.  
-![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/3.JPG?raw=true)
- 
-Now we can display what is inside out output file  
-![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/4.JPG?raw=true)
-
-
-Below is an output file which contains list of common friends first two numbers represent two facebook profiles and rest of it their common friends.   
-![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/5.JPG?raw=true)
-![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/6.JPG?raw=true)  
+First we had to run DFS by calling `start-dfs.sh` command from command line, which will start all needed nodes. Next step was to create directory in HDFS place the file (dataset) into newly created directory, by calling `-copyFromLocal` command in HDFS. In order to copy a file we ad to make sure that our datanode is running. We can check running nodes by using `JPS` command.   
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%202/Documentation/Lab2-1.png?raw=true)  
+For code implementation part we had to specify Hadoop Home and Spark Home variables, need to make sure that both are running on same version of Python. There are two functions in our code:  
+1. Map function  
+We map the data, by selection user and list of their friends. We store list of friends and give them unique keys   
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%202/Documentation/lab2-5.png?raw=true)  
+2. Reduce function   
+We find common friends y counting keys.    
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%202/Documentation/lab2-6.png?raw=true)  
+We get input dataset from HDFS and output result into HDFS as well.  
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%202/Documentation/Lab2-2.png?raw=true)  
 
 _Task 2_  
 In this task, we use YouTube dataset. Using this data set, we perform some analysis and try to apply MapReduce methods to handle data and sort the output. There are two problems we solve here.  
