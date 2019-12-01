@@ -8,7 +8,7 @@ Add video link
 **Source Code:**  
 **Task 1:**  
 [Code](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%202/Source%20Code/Lab2_Task1/Lab2_Task1/CommonFriends.py)    
-[Output](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Source%20code/Lab1/WordCount/Output/part-r-00000)           
+[Output](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%202/Source%20Code/Lab2_Task1/Lab2_Task1/output/part-00000)           
 **Task 2:**  
 -- Code  
 **Task 3**  
@@ -74,8 +74,8 @@ _Task 2_
 
 _Task 1_     
 For task 1 we were given a dataset which had a list of friends. Dataset can be found [here.](https://umkc.app.box.com/s/w3kjvikyxm7nerkp75sdnqfvnj7rhs50) 
-
-![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%201/Documentation/35.JPG?raw=true)  
+**Output**    
+![](https://github.com/Gnkhakimova/CS5590-BigData/blob/master/Lab%202/Documentation/Lab2-4.png?raw=true)  
 
 _Task 2_  
  
