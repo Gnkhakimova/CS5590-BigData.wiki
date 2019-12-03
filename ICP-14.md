@@ -1,6 +1,6 @@
 # ICP 14    
-[Source Code](https://github.com/Gnkhakimova/CS5590-BigData/tree/master/Lesson%2014/Source%20Code/ScalaMachineLearning/src/main/scala)  
-
+[Source Code](https://github.com/Gnkhakimova/CS5590-BigData/tree/master/Lesson%2014/Source%20Code/ScalaMachineLearning/src/main/scala)   
+[Video](https://www.youtube.com/watch?v=9RVOfFAnziY&list=PLzEqQ3Qx_92IPfWewNs812NLXYJzII0ii)   
 Task for this ICP was to run different machine learning algorithms on datasets.    
 ## Decision Tree  
 It is an algorithm which is used in machine learning for classification problems. It uses graph like structure, which makes decisions on each level.  
